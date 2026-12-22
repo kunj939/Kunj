@@ -235,11 +235,25 @@ figcaption.label {
   border-bottom: 1px solid;
   padding: 6px 0;
 }
-#yaitro .preview, #tablebloom .preview {
+#yaitro .preview {
   background: repeating-radial-gradient(ellipse at bottom left, transparent 0 8px, #173fc024 9px 10px), #dce6f4;
 }
-#tablebloom .preview {
-  background: repeating-linear-gradient(45deg, transparent 0 7px, #d259332b 7px 8px), #ffe0ca;
+.menu-scene {
+  background: #183929;
+  color: #fff8eb;
+  overflow: hidden;
+  border-radius: 5px;
+}
+.menu-scene small {
+  display: block;
+  position: relative;
+  background: inherit;
+  color: inherit;
+  padding: 12px 16px;
+  font-size: clamp(11px, 1vw, 13px);
+}
+.menu-scene img {
+  transition: transform 0.5s;
 }
 #nri .diagram {
   background: url(assets/landscape.svg) center/cover, #112b7a;
