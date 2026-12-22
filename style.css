@@ -528,3 +528,39 @@ footer a {
     gap: 14px;
   }
 }
+
+/* Keep the project image beside the opening paragraph on expansion. */
+article:has(details[open]) {
+  align-items: start;
+}
+summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+}
+summary::after {
+  display: grid;
+  place-items: center;
+  flex: 0 0 30px;
+  height: 30px;
+  border: 1px solid;
+  border-radius: 50%;
+}
+details[open] summary::after {
+  background: var(--blue);
+  color: white;
+}
+details h4 {
+  margin: 26px 0 8px;
+  font-size: 18px;
+  letter-spacing: -0.025em;
+}
+details p {
+  margin-top: 0;
+  font-size: 16px;
+}
+p {
+  text-wrap: pretty;
+}

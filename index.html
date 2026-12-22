@@ -38,8 +38,9 @@
             >
           </h1>
           <p>
-            I build offline AI at Nomura Research Institute (NRI). I’m an IIT
-            Bombay alumnus and the founder of Yaitro and TableBloom.
+            At Nomura Research Institute (NRI), I build AI tools that run
+            entirely offline. I also founded Yaitro, a travel planner, and
+            TableBloom, a restaurant ordering system.
           </p>
           <div class="actions">
             <a class="button" href="#projects"
@@ -70,7 +71,7 @@
             alt="A boat crosses Powai Lake beneath a cobalt ridge that turns into a wireframe."
 >
           <figcaption class="label">
-            Fig. 01 &nbsp; / &nbsp; Powai Lake, Mumbai
+            Powai Lake &nbsp; / &nbsp; Mumbai, India
           </figcaption>
         </figure>
       </div>
@@ -92,24 +93,27 @@
             <div class="label">01 / NRI · Internal platform</div>
             <h3>Private AI at NRI</h3>
             <p>
-              Teams needed AI tools that could work entirely offline. I built
-              NRI’s first in-house AI platform, from model serving to the
-              interface.
+              NRI teams needed a way to use language models without sending
+              data outside the organisation. I built the company’s first
+              in-house AI platform, from the GPU setup to the interface
+              teams use.
             </p>
             <small>LLMs · RAG · FastAPI · React</small>
             <details>
-              <summary>Read case study</summary>
+              <summary>Read the NRI case study</summary>
               <h4>Keeping inference local</h4>
               <p>
-                I configured the GPU environment and deployed language models
-                locally. Retrieval brings relevant context into the prompt so
-                the model can answer without calling an external service.
+                I configured the GPUs and deployed language models on NRI’s
+                own infrastructure. When someone asks a question, the system
+                retrieves relevant information and adds it to the prompt.
+                The model generates its answer locally.
               </p>
-              <h4>Giving teams a choice</h4>
+              <h4>Choosing agents by task</h4>
               <p>
-                I organized independent agents by industry and capability. Teams
-                can enable the skills they need through a shared interface. The
-                platform is internal. The diagram illustrates the concept.
+                I grouped agents by industry and task so teams could choose
+                the capabilities they needed in one interface. The diagram
+                shows how the components fit together in the private
+                environment.
               </p>
               <a href="https://www.nri.com/en">About NRI ↗</a>
             </details>
@@ -129,24 +133,25 @@
             <div class="label">02 / Founder · Live product</div>
             <h3>Yaitro</h3>
             <p>
-              How far can a travel budget go? I built Yaitro to turn dates,
-              interests and a spending limit into a day-by-day trip.
+              A cheaper hotel across town can mean spending more on taxis. I built Yaitro to show travellers what a whole trip
+              could cost, day by day.
             </p>
             <small>Generative AI · Knowledge graph</small>
             <details>
-              <summary>Read case study</summary>
-              <h4>One plan for the whole trip</h4>
+              <summary>Read the Yaitro case study</summary>
+              <h4>Where to stay and what it costs</h4>
               <p>
-                Travellers and agents have to reconcile routes, places to stay
-                and costs across separate searches. I brought those decisions
-                into a single itinerary for trips in India and abroad.
+                Choosing where to stay affects how far you travel each day
+                and how much you spend on transport. Yaitro puts
+                accommodation, routes and daily expenses side by side so
+                travellers and agents can weigh those choices together.
               </p>
               <h4>From preferences to a route</h4>
               <p>
-                Yaitro pairs generative AI with the India Travel Knowledge Tree.
-                The live planner lays out activities, meals, stays and transport
-                by day, with estimated expenses so travellers can compare the
-                plan with their budget.
+                Travellers enter their dates, interests and budget. Yaitro
+                combines generative AI with the India Travel Knowledge Tree
+                to build a daily itinerary with estimated costs for meals,
+                activities, transport and accommodation.
               </p>
             </details>
             <a href="https://yaitro.com">Visit Yaitro ↗</a>
@@ -166,23 +171,23 @@
             <div class="label">03 / Founder · Live product</div>
             <h3>TableBloom</h3>
             <p>
-              I built restaurant software that connects the menu at a guest’s
-              table to the team handling orders and bills.
+              I built TableBloom so guests can order from their phones while
+              staff track orders and bills by table.
             </p>
             <small>Web SaaS · JavaScript · QR codes</small>
             <details>
-              <summary>Read case study</summary>
+              <summary>Read the TableBloom case study</summary>
               <h4>Ordering without an account</h4>
               <p>
-                Guests want to see the menu and order quickly. I made a
-                restaurant’s QR code the entry point. A scan opens its menu
-                directly in the browser, without a customer login.
+                Scanning a QR code opens the restaurant’s menu in the
+                guest’s browser. Guests can browse and order without
+                installing an app or creating an account.
               </p>
-              <h4>Two sides of the table</h4>
+              <h4>Managing orders by table</h4>
               <p>
-                The web app separates guest ordering from the restaurant login.
-                Staff can manage orders and table bills while customers use
-                their own phones. The restaurant login is live.
+                I kept the staff tools behind a separate sign-in. Guests see
+                the menu and place orders. Staff can follow those orders and
+                manage the bill for each table.
               </p>
             </details>
             <a href="https://tablebloom.in">Visit TableBloom ↗</a>
@@ -194,14 +199,16 @@
           <div class="label">Research / In preparation</div>
           <h2>λ-Fusion clustering</h2>
           <p>
-            Two students can write about the same topic and feel very
-            differently about it. Tanmay Shah and I combine meaning and emotion
-            to cluster open-ended student feedback.
+            “The assignments were challenging” could be praise or a
+            complaint. Tanmay Shah and I are studying how to group student
+            feedback by both the topic students discuss and how they feel
+            about it.
           </p>
           <p>
-            We compare λ-Fusion with established clustering methods. The anger
-            cluster feeds a Difficulty-Weighted Anger Index that flags courses
-            for closer review.
+            We’re comparing λ-Fusion with established clustering methods. We
+            use comments that express anger to calculate a Difficulty-Weighted
+            Anger Index, which helps identify courses that merit a closer
+            look.
           </p>
         </div>
         <img
@@ -219,8 +226,9 @@
           <div>
             <h3>Associate Consultant, AI · NRI Group</h3>
             <p>
-              I build private AI systems, from offline model deployment to the
-              agents and interfaces teams use.
+              I deploy language models on local GPUs and build the retrieval
+              services, agents and interfaces that let teams use them
+              offline.
             </p>
           </div>
         </div>
@@ -232,9 +240,10 @@
               Management
             </h3>
             <p>
-              I linked social media sentiment to company risk events using named
-              entity recognition and fuzzy matching to reconcile company names
-              across sources.
+              Companies often appear under different names in news reports
+              and social media posts. I used named entity recognition and
+              fuzzy matching to connect posts about a company with risk
+              events involving it.
             </p>
           </div>
         </div>
@@ -243,8 +252,8 @@
           <div>
             <h3>Placement Interview Coordinator · IIT Bombay</h3>
             <p>
-              I coordinated campus interviews between students and recruiting
-              companies.
+              I coordinated interviews for students and employers during IIT
+              Bombay’s campus recruitment season.
             </p>
           </div>
         </div>
@@ -275,22 +284,26 @@
         <h2>About me</h2>
         <div>
           <p>
-            I studied physics to understand how the universe works. (Plot twist:
-            the universe won.) So I switched to statistics to understand how
-            data works. Now I spend my days making machines think without ever
-            calling the internet.
-          </p>
-          <p>Fuelled by chai, curiosity and <code>nvidia-smi</code>.</p>
-          <h3>Beyond the work</h3>
-          <p>
-            I watch every ball of cricket. Predicting a batting collapse is
-            still harder than training a model. I play basketball, though my
-            jump shot is less consistent than my models.
+            I studied physics at BIT Mesra, then moved to Mumbai for a
+            master’s in applied statistics and informatics at IIT Bombay.
+            The lake in the illustration above is Powai Lake, just beside
+            campus.
           </p>
           <p>
-            Rap is the soundtrack to most of my late-night builds. As for
-            shayari, I read it, quote it and love it. My first original sher is
-            still loading: 3%.
+            When I design a product, I start with a question. What decision
+            is the person on the other side of the screen trying to make?
+            For a traveller, it might be whether to stay one more day.
+            For restaurant staff, it might be which table to serve next.
+          </p>
+          <h3>Away from the keyboard</h3>
+          <p>
+            I’ll watch every ball of a cricket match. On the basketball
+            court, I’m still working on my jump shot.
+          </p>
+          <p>
+            I listen to rap when I’m coding late at night. I also love
+            reading shayari. I can quote a fair few couplets, though I’ve
+            yet to finish one of my own.
           </p>
         </div>
       </section>
